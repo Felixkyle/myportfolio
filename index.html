@@ -2098,7 +2098,7 @@
             { n: 'Mr. Ikenna', r: 'Owner, Kamieo Kreations', q: 'You did a great job. The website looks very nice and represents the brand well.' }
         ];
         /* ========================================================== */
-        const img = (d, n, a) => `<img src="${I}${d}/${n}.png" alt="${a}" loading="lazy" decoding="async" onerror="ie(this)">`;
+        const img = (d, n, a) => `<img src="${I}${n}.png" alt="${a}" loading="lazy" decoding="async" onerror="ie(this)">`;
         // if a file is not found under images/, try images/ once (for hosts that serve from the public folder); then hide it or show a labelled placeholder
         function ie(i) { const u = i.getAttribute('src'); if (!i.dataset.f) { i.dataset.f = 1; i.src = u.indexOf('images/') === 0 ? u.slice(7) : 'public/' + u; return } if (i.classList.contains('av') || i.closest('.portrait')) { const d = document.createElement('div'); d.className = i.className + ' phold'; d.textContent = 'FO'; i.replaceWith(d); return } i.style.display = 'none'; const f = i.closest('.fr'); if (f) f.classList.add('ph0') }
         const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
