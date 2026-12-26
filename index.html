@@ -2197,30 +2197,7 @@
 
         // hero drifts slower than the page
         addEventListener('scroll', () => { if (mob.matches) return; const y = Math.min(scrollY, 900); $('scene').style.transform = 'translateY(' + y * .14 + 'px)' }, { passive: true });
-        // cursor: one small point that eases after the mouse and opens into a labelled lens over projects and links.
-        (() => {
-            if (reduce || !matchMedia('(hover:hover) and (pointer:fine)').matches) return;
-            document.documentElement.classList.add('fine');
-            const el = $('cur'), tx = el.querySelector('span');
-            let x = -100, y = -100, cx = -100, cy = -100, on = false, run = false, mode = '';
-            function setMode(t) {
-                let m = '', l = '';
-                if (t.closest) { if (t.closest('.fr')) { m = 'view'; l = 'View' } else if (t.closest('a,button,input,textarea')) m = 'link' }
-                if (m !== mode) { mode = m; el.className = m; tx.textContent = l }
-            }
-            addEventListener('pointermove', e => {
-                if (e.pointerType !== 'mouse') return; x = e.clientX; y = e.clientY;
-                if (!on) { on = true; cx = x; cy = y; el.style.opacity = 1 }
-                setMode(e.target); if (!run) { run = true; requestAnimationFrame(loop) }
-            }, { passive: true });
-            document.documentElement.addEventListener('mouseleave', () => { on = false; el.style.opacity = 0 });
-            function loop() {
-                cx += (x - cx) * .28; cy += (y - cy) * .28;
-                el.style.transform = 'translate3d(' + cx + 'px,' + cy + 'px,0)';
-                if (Math.abs(x - cx) < .1 && Math.abs(y - cy) < .1) { run = false; return }
-                requestAnimationFrame(loop)
-            }
-        })();
+        // cursor: one small point that eases after the mouse and opens into a labelled lens over projects and links
         // nav + reveal
         const setMenu = o => { $('nl').classList.toggle('open', o); $('mb').setAttribute('aria-expanded', o); $('mb').textContent = o ? 'Close' : 'Menu'; document.body.style.overflow = o ? 'hidden' : '' };
         $('mb').onclick = () => setMenu(!$('nl').classList.contains('open'));
