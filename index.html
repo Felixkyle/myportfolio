@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Felix Olajide — Fullstack & Mobile App Developer</title>
+    <title>Felix Olajide — Full-Stack Developer</title>
     <meta name="description"
-        content="Felix Olajide, fullstack and mobile app developer. Websites, platforms and Flutter apps built to look credible and run fast.">
+        content="Felix Olajide is a Full-Stack Developer building responsive websites, web applications and digital platforms with modern frontend and backend technologies.">
     <meta name="theme-color" content="#0a1220">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1035,7 +1035,7 @@
         }
 
         /* cursor (desktop mouse only): a small point that eases after the mouse and opens into a labelled lens */
-               /* blue arrow cursor */
+        /* blue arrow cursor */
         html {
             cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cpath d='M4 3l19 9.5-8.2 2.3L11 23z' fill='%232f5f99' stroke='%23fff' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E") 4 3, auto;
         }
@@ -1803,6 +1803,11 @@
                 z-index: 60
             }
         }
+
+        .stack .pane {
+            transition: transform .9s cubic-bezier(.16, 1, .3, 1);
+            animation: fl 9s ease-in-out infinite
+        }
     </style>
     <script>
         /* day/night before first paint: the visitor's own saved choice, else daytime = light, evening = dark */
@@ -1852,7 +1857,7 @@
         <div id="hero">
             <div>
                 <h1 class="up" style="--i:1">I build websites and apps that <span>win trust.</span></h1>
-                <p class="lead up" style="--i:2">Fullstack and mobile developer with 5+ years and 30+ projects
+                <p class="lead up" style="--i:2">Full-Stack Developer with 5+ years of experience and 30+ projects
                     delivered. Fast, clear sites and apps that get found on Google and turn visitors into enquiries.</p>
                 <div class="row up" style="--i:3"><a class="btn main" href="#work">Explore my work</a><a class="btn"
                         href="#contact">Get in touch</a></div>
@@ -1868,7 +1873,7 @@
             <div class="wrap about rv">
                 <figure class="glass portrait"><img src="images/linkdeln-img.jpeg" alt="Felix Olajide"
                         onerror="ie(this)">
-                    <figcaption><b>Felix Olajide</b><span>Fullstack &amp; mobile app developer</span></figcaption>
+                    <figcaption><b>Felix Olajide</b><span>Full-Stack Developer</span></figcaption>
                 </figure>
                 <div>
                     <h2>Built to be used, not just looked at</h2>
@@ -2010,7 +2015,7 @@
         </section>
     </main>
     <footer>
-        <div class="wrap"><span>© 2026 Felix Olajide</span><span>Fullstack and mobile app developer</span></div>
+        <div class="wrap"><span>© 2026 Felix Olajide</span><span>Full-Stack Developer</span></div>
     </footer>
     <div id="lb" role="dialog" aria-modal="true"><button class="btn" id="x">Close</button>
         <div class="lbin" id="lbin"></div>
@@ -2023,15 +2028,15 @@
         // ADD A PROJECT: copy a block, set dir (folder name), put its screenshots in that folder, and list their names. "url" adds a Visit live site button.
         const P = [
             { dir: 'crossborder', url: 'https://crossbordermarketing.africa/', t: 'Crossborder Marketing', d: 'International digital marketing agency site with campaign-led visuals and lead generation pages.', g: ['HTML', 'CSS', 'JavaScript'], th: 'cbm-01', s: ['cbm-02', 'cbm-03', 'cbm-04', 'cbm-05', 'cbm-06', 'cbm-07'] },
-            { dir: 'candorra', url: 'https://github.com/Felixkyle', lbl: 'View my GitHub', t: 'Candorra Asset Development', d: 'Property and asset development platform with dynamic listings, built for high-value clients.', g: ['TypeScript', 'Node.js', 'Figma'], th: 'candorra-1', s: ['candorra-2', 'candorra-3', 'candorra-4', 'candorra-5', 'candorra-6'] },
-            { dir: 'cephas-arts', url: 'https://github.com/Felixkyle', lbl: 'View my GitHub', t: 'Cephas Arts', d: 'Digital home for a West African music artist, with streaming links, tour dates and a strong visual identity.', g: ['React', 'TypeScript', 'CSS'], th: 'Cephas-Arts-2', s: ['Cephas-Arts-3', 'Cephas-Arts-4', 'Cephas-Arts-5', 'Cephas-Arts-6'] },
-            { dir: 'architecture', url: 'https://github.com/Felixkyle', lbl: 'View my GitHub', t: 'Architectural Services', d: 'A clear online presence for an architecture practice, built to help clients understand the services.', g: ['JavaScript', 'HTML/CSS', 'Node.js'], th: 'arch-01', s: ['arch-02', 'arch-03', 'arch-04', 'arch-05', 'arch-06'] },
-            { dir: 'hrm-playhouse', url: 'https://thehrplayhousehub.org/', t: 'HRM Playhouse', d: 'Master’s-level research platform at Covenant University with an interactive interface and academic content management.', g: ['React', 'TypeScript'], th: 'hr-01', s: ['hr-02', 'hr-03', 'hr-04', 'hr-05', 'hr-06', 'hr-07'] },
-            { dir: 'e-invitation', url: 'https://github.com/Felixkyle/revamped-dee-and-deb', lbl: 'View on GitHub', t: 'Wedding E-Invitation', d: 'Elegant e-invitation with event details for guests and RSVP built in.', g: ['React', 'Tailwind CSS'], th: 'e-01', s: ['e-02', 'e-03', 'e-04', 'e-05', 'e-06', 'e-07'] },
+            { dir: 'candorra', t: 'Candorra Asset Development', d: 'A digital platform for a property and asset development business, presenting its brand, services and development offering through a structured web experience.', g: ['TypeScript', 'JavaScript', 'HTML', 'CSS', 'Figma'], th: 'candorra-1', s: ['candorra-2', 'candorra-3', 'candorra-4', 'candorra-5', 'candorra-6'] },
+            { dir: 'cephas-arts', t: 'Cephas Arts', d: 'Digital home for a West African music artist, with streaming links, tour dates and a strong visual identity.', g: ['React', 'TypeScript', 'CSS'], th: 'Cephas-Arts-2', s: ['Cephas-Arts-3', 'Cephas-Arts-4', 'Cephas-Arts-5', 'Cephas-Arts-6'] },
+            { dir: 'architecture', t: 'Architectural Services', d: 'A clear online presence for an architecture practice, built to help clients understand the services.', g: ['JavaScript', 'HTML/CSS', 'Node.js'], th: 'arch-01', s: ['arch-02', 'arch-03', 'arch-04', 'arch-05', 'arch-06'] },
+            { dir: 'hrm-playhouse', url: 'https://thehrplayhousehub.org/', t: 'HR Playhouse Hub', d: 'An HR learning and professional development platform built to support HR managers with structured learning resources, platform features and certification-related activities.', g: ['React', 'TypeScript', 'Node.js', 'Express.js'], th: 'hr-01', s: ['hr-02', 'hr-03', 'hr-04', 'hr-05', 'hr-06', 'hr-07'] },
+            { dir: 'e-invitation', url: 'https://github.com/Felixkyle/revamped-dee-and-deb', lbl: 'View on GitHub', t: 'Wedding E-Invitation', d: 'A responsive digital wedding invitation that brings event information and guest RSVP functionality together in one accessible experience.', g: ['React', 'HTML', 'Tailwind CSS'], th: 'e-01', s: ['e-02', 'e-03', 'e-04', 'e-05', 'e-06', 'e-07'] },
             // NEW PROJECTS: add cover.png, 1.png, 2.png ... to each folder, then edit the description and tags below.
-            { dir: 'kadis-digitals', url: 'https://kadisdigitals.com', t: 'Kadis Digitals', d: 'Company website for Kadis Digitals.', o: 'Found on Google within weeks of launch: 1.4K search impressions and 200+ clicks to the site’s pages.', g: ['Web design', 'Development'], th: 'kd_01', s: ['kd_02', 'kd_03', 'kd_04', 'kd_05', 'kd_06'] },
-            { dir: 'kadis-event-media', url: 'https://eventmedia.kadisdigitals.com', t: 'Kadis Event Media', d: 'Event media website on the Kadis Digitals platform.', g: ['Web design', 'Development'], th: 'eve_01', s: ['eve_02', 'eve_03', 'eve_04'] },
-            { dir: 'kamieo-kreations', url: 'https://kamieokreations.com', t: 'Kamieo Kreations', d: 'Brand website for Kamieo Kreations.', g: ['Web design', 'Development'], th: 'kam_01', s: ['kam_02', 'kam_03', 'kam_04', 'kam_05', 'kam_06'] }
+            { dir: 'kadis-digitals', url: 'https://kadisdigitals.com', t: 'Kadis Digitals', d: 'A corporate website supporting Kadis Digitals’ positioning as a technology and digital solutions company, presenting its services and business offering through a structured online presence.', o: 'Recorded 1.4K Google search impressions and 200+ clicks within the first few weeks after launch.', g: ['Vanilla JavaScript', 'PHP', 'Supabase', 'SQL'], th: 'kd_01', s: ['kd_02', 'kd_03', 'kd_04', 'kd_05', 'kd_06'] },
+            { dir: 'kadis-event-media', url: 'https://eventmedia.kadisdigitals.com', t: 'Kadis Event Media', d: 'An event media website built within the Kadis Digitals ecosystem, giving the event media offering its own focused online presence.', g: ['Vanilla JavaScript', 'PHP', 'Supabase', 'SQL'], th: 'eve_01', s: ['eve_02', 'eve_03', 'eve_04'] },
+            { dir: 'kamieo-kreations', url: 'https://kamieokreations.com', t: 'Kamieo Kreations', d: 'A brand website for Kamieo Kreations, presenting the business and its creative offering through a responsive web presence.', g: ['HTML', 'CSS', 'Vanilla JavaScript', 'Supabase'], th: 'kam_01', s: ['kam_02', 'kam_03', 'kam_04', 'kam_05', 'kam_06'] }
         ];
         const A = [{ t: 'Clapmi', d: 'Livestreaming where viewers take part in live competitions and shared rewards. Collaboration.', i: 'app-img-01' }, { t: 'JKL', d: 'Afterschool program management: attendance, schedules and reports in one place. Collaboration.', i: 'app-img-02' }, { t: 'Signal Wallet', d: 'Personal project that tracks signals and market changes in crypto.', i: 'app-img-06' }];
         /* ================= EDIT YOUR CONTENT HERE ================= */
@@ -2039,7 +2044,7 @@
         const STATS = [
             { n: 5, suf: '+', l: 'Years of experience' },
             { n: 30, suf: '+', l: 'Projects delivered' },
-            { n: 500, suf: '+', l: 'HR managers onboarded', x: 'HRM Playhouse Hub' },
+            { n: 500, suf: '+', l: 'HR managers onboarded', x: 'HR Playhouse Hub' },
             { n: 1000, suf: '+', l: 'Clicks to the site', x: 'Crossborder Marketing platform' },
             { n: 1.4, dec: 1, suf: 'K', l: 'Google impressions', x: 'Kadis Digitals site, within its first few weeks' },
             { n: 200, suf: '+', l: 'Clicks from Google', x: 'Same site, same period, pages ranking in search' }
@@ -2047,7 +2052,8 @@
         // skills, grouped. Add or remove names freely.
         const SK = [
             { g: 'Frontend', i: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Tailwind CSS'] },
-            { g: 'Backend', i: ['Node.js'] },
+            { g: 'Backend', i: ['Node.js', 'Express.js', 'PHP'] },
+            { g: 'Database and backend services', i: ['Supabase', 'SQL'] },
             { g: 'Mobile apps', i: ['Flutter'] },
             { g: 'CMS', i: ['WordPress'] },
             { g: 'Design', i: ['Figma', 'Design to code'] },
@@ -2058,24 +2064,24 @@
             {
                 role: 'Web Developer', org: 'Crossborder Marketing', per: '',
                 pts: ['Built the agency platform, which passed 1,000+ clicks.',
-                    'The team used the site to land about 10% more business on a normal day.',
+                    
                     'Set up Meta Pixel and Google Analytics to track campaigns and visitor behaviour.'],
                 tags: ['HTML', 'CSS', 'JavaScript', 'Meta Pixel', 'Google Analytics']
             },
             {
-                role: 'Fullstack Developer', org: 'Kadis Digitals', per: '',
+                role: 'Full-Stack Developer', org: 'Kadis Digitals', per: '',
                 pts: ['Built and launched the company platform as the fullstack developer.',
                     'Optimised it properly for search: 1.4K Google impressions and 200+ clicks within a few weeks of going live.'],
-                tags: ['Web design', 'Development', 'SEO']
+                tags: ['Vanilla JavaScript', 'PHP', 'Supabase', 'SQL', 'SEO']
             },
             {
-                role: 'Fullstack Developer', org: 'HRM Playhouse Hub', per: '',
+                role: 'Full-Stack Developer', org: 'HR Playhouse Hub', per: '',
                 pts: ['Built the platform that onboarded 500+ HR managers.',
-                    'Members get certified on it and learn how the hub works.'],
-                tags: ['React', 'TypeScript']
+                    'Implemented platform functionality supporting learning activities and certification workflows.'],
+                tags: ['React', 'TypeScript', 'Node.js', 'Express.js']
             },
             {
-                role: 'Fullstack and Mobile App Developer', org: 'Freelance', per: '5+ years',
+                role: 'Full-Stack and Mobile App Developer', org: 'Freelance', per: '5+ years',
                 pts: ['30+ websites, platforms and apps delivered across marketing, property, music, architecture, education and fashion.',
                     'Websites in React and TypeScript, mobile apps in Flutter, from Figma design to launch.'],
                 tags: ['React', 'TypeScript', 'Flutter', 'Node.js', 'Figma']
@@ -2092,15 +2098,37 @@
             { n: 'Mr. Ikenna', r: 'Owner, Kamieo Kreations', q: 'You did a great job. The website looks very nice and represents the brand well.' }
         ];
         /* ========================================================== */
-        const img = (d, n, a) => `<img src="${I}${n}.png" alt="${a}" loading="lazy" decoding="async" onerror="ie(this)">`;
+        const img = (d, n, a) => `<img src="${I}${d}/${n}.png" alt="${a}" loading="lazy" decoding="async" onerror="ie(this)">`;
         // if a file is not found under images/, try images/ once (for hosts that serve from the public folder); then hide it or show a labelled placeholder
         function ie(i) { const u = i.getAttribute('src'); if (!i.dataset.f) { i.dataset.f = 1; i.src = u.indexOf('images/') === 0 ? u.slice(7) : 'public/' + u; return } if (i.classList.contains('av') || i.closest('.portrait')) { const d = document.createElement('div'); d.className = i.className + ' phold'; d.textContent = 'FO'; i.replaceWith(d); return } i.style.display = 'none'; const f = i.closest('.fr'); if (f) f.classList.add('ph0') }
         const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
         const TONE = () => document.documentElement.dataset.theme === 'light' ? '47,95,153' : '165,205,250';
-        // hero stack
+        // hero stack: breathes as before, and the front screenshot flips to the next every 4 seconds
         const st = $('stack');
-        const stk = () => { const k = Math.min(1, ($('scene').clientWidth || 560) / 560); st.innerHTML = P.slice(0, 5).map((p, i) => `<div class="pane" style="transform:translate3d(${(i * 46 - 90) * k}px,${(i * -26 + 40) * k}px,${(i * -110 + 100) * k}px) rotateY(-22deg) rotateX(6deg);animation-delay:${i * -1.4}s">${img(p.dir, p.th, p.t)}</div>`).join('') };
-        stk(); let sw0 = innerWidth; addEventListener('resize', () => { if (Math.abs(innerWidth - sw0) > 40) { sw0 = innerWidth; stk() } });
+        st.innerHTML = P.slice(0, 5).map((p, i) => `<div class="pane" style="animation-delay:${i * -1.4}s">${img(p.dir, p.th, p.t)}</div>`).join('');
+        const panes = [...st.children];
+        let front = 0;
+        const spot = i => {
+            const k = Math.min(1, ($('scene').clientWidth || 560) / 560);
+            return `translate3d(${(i * 46 - 90) * k}px,${(i * -26 + 40) * k}px,${(i * -110 + 100) * k}px) rotateY(-22deg) rotateX(6deg)`;
+        };
+        const place = () => panes.forEach((el, n) => el.style.transform = spot((n - front + panes.length) % panes.length));
+        place();
+        let sw0 = innerWidth;
+        addEventListener('resize', () => { if (Math.abs(innerWidth - sw0) > 40) { sw0 = innerWidth; place() } });
+        if (!reduce) setInterval(() => {
+            if (document.hidden) return;
+            const leaving = panes[front], from = leaving.style.transform;
+            front = (front + 1) % panes.length;
+            place();
+            const to = leaving.style.transform;
+            leaving.animate([
+                { transform: from + ' rotateY(0deg)', opacity: 1 },
+                { transform: from + ' rotateY(90deg)', opacity: 0, offset: .45 },
+                { transform: to + ' rotateY(-90deg)', opacity: 0, offset: .55 },
+                { transform: to + ' rotateY(0deg)', opacity: 1 }
+            ], { duration: 900, easing: 'ease-in-out' });
+        }, 4000);
         let mx = 0, my = 0;
         $('scene').addEventListener('pointermove', e => { const r = e.currentTarget.getBoundingClientRect(); mx = (e.clientX - r.left) / r.width - .5; my = (e.clientY - r.top) / r.height - .5; if (!reduce) st.style.transform = `rotateY(${mx * 10}deg) rotateX(${-my * 8}deg)` });
         $('scene').addEventListener('pointerleave', () => st.style.transform = '');
